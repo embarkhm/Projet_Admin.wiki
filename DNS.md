@@ -1,4 +1,4 @@
-Dans un dossier quelconque, créez 1 nouveaux fichiers : "Dockerfile". Copier-coller ensuite le contenu de ses fichiers se trouvant sur https://www.github.com/ et collez le dans les fichiers ad-hocs.
+Dans un dossier quelconque, créez 1 nouveaux fichiers : "Dockerfile". Copier-coller ensuite le contenu de ses fichiers se trouvant sur https://www.https://github.com/embarkhm/Projet_Admin/ et collez le dans les fichiers ad-hocs.
 
 Dans le shell, faites la commande
 
