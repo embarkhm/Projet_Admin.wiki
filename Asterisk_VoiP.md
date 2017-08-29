@@ -1,5 +1,4 @@
-Dans un dossier quelconque, créez 5 nouveaux fichiers : "Dockerfile", "extensions.conf", "sip.conf", "users.conf" et "voicemail.conf". Copier-coller ensuite le contenu de ses fichiers se trouvant sur https://github.com/embarkhm/Projet_Admin/ et collez le dans les fichiers ad-hocs. Le fichier "start.sh" se trouvant sur github ne sert à rien et n'est là qu'en cas de refonte du fichier "Dockerfile"
-
+Dans un dossier quelconque, créez 5 nouveaux fichiers : "Dockerfile", "extensions.conf", "sip.conf", "users.conf" et "voicemail.conf". Copier-coller ensuite le contenu de ses fichiers se trouvant sur https://github.com/embarkhm/Projet_Admin/ et collez le dans les fichiers ad-hocs.
 Dans le shell, faites la commande
 
 `sudo docker build -t asterisk .`
